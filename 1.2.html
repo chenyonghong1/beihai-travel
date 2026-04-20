@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="2026广西北海旅游攻略官方推荐版，涵盖涠洲岛、银滩、侨港美食、交通住宿等全方位信息。">
+    <meta name="keywords" content="北海旅游,北海攻略,涠洲岛,银滩,侨港美食,北海住宿,北海交通">
+    <title>广西北海旅游攻略 - 官方推荐版（无图版）</title>
+    <!-- 百度统计 -->
+    <script>
+        var _hmt = _hmt || [];
+        (function() {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?8b379c88f12436c805316a3e50c2ae39";
+            var s = document.getElementsByTagName("script")[0]; 
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "TouristDestination",
+            "name": "广西北海",
+            "description": "北海是中国广西壮族自治区的一个沿海城市，以银滩、涠洲岛和丰富的美食文化而闻名。",
+            "touristType": "Beach, Island, Culture, Food",
+            "url": "https://www.example.com/beihai-travel-guide",
+            "image": "https://www.example.com/beihai.jpg",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "中国",
+                "addressRegion": "广西"
+            }
+        }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+        }
+        :root {
+            --primary: #0369a1;
+            --primary-light: #0284c7;
+            --secondary: #38bdf8;
+            --light-blue: #e0f2fe;
+            --success: #059669;
+            --gray: #475569;
+            --dark-gray: #1e293b;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+        body {
+            background: linear-gradient(145deg, #f1f5f9 0%, #e6edf4 100%);
+            color: var(--dark-gray);
+            line-height: 1.65;
+            padding: 20px;
+        }
+        .time-box {
+            text-align: center;
+            background: var(--primary);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 60px;
+            margin: 0 auto 25px;
+            max-width: 520px;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 8px 18px rgba(3,105,161,0.25);
+            backdrop-filter: blur(2px);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        .header h1 {
+            font-size: 2.2rem;
+            background: linear-gradient(135deg, #0369a1, #0ea5e9);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            display: inline-block;
+            border-bottom: 4px solid var(--secondary);
+            padding-bottom: 8px;
+        }
+        .header p {
+            color: var(--gray);
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+        .nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 35px;
+        }
+        .nav-btn {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 50px;
+            background: white;
+            color: var(--primary);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border: 1px solid rgba(3,105,161,0.2);
+        }
+        .nav-btn:hover {
+            background: var(--light-blue);
+            transform: translateY(-3px);
+        }
+        .nav-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            box-shadow: 0 8px 16px rgba(3,105,161,0.3);
+        }
+        main.content {
+            max-width: 1280px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.98);
+            border-radius: 36px;
+            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.2);
+            padding: 40px 38px;
+        }
+        .section {
+            display: none;
+            animation: fadeSlide 0.35s ease-out;
+        }
+        .section.active {
+            display: block;
+        }
+        @keyframes fadeSlide {
+            from { opacity: 0; transform: translateY(12px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+        /* 图片画廊样式保留但不使用，以防万一 */
+        .img-gallery {
+            display: none; /* 确保不显示 */
+        }
+        .section h2 {
+            color: var(--primary);
+            font-size: 1.9rem;
+            margin: 20px 0 18px;
+            border-left: 6px solid var(--secondary);
+            padding-left: 20px;
+        }
+        .content-text h3 {
+            color: #0c4a6e;
+            margin: 28px 0 12px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px dashed var(--light-blue);
+            padding-bottom: 6px;
+        }
+        .content-text p, .content-text li {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        .content-text ul, .content-text ol {
+            padding-left: 1.8rem;
+            margin: 15px 0 20px;
+        }
+        .highlight-box {
+            background: #eef2ff;
+            border-radius: 24px;
+            padding: 18px 22px;
+            margin: 20px 0;
+            border-left: 6px solid var(--primary);
+        }
+        .source-links {
+            background: #f1f5f9;
+            border-radius: 24px;
+            padding: 18px 22px;
+            margin: 30px 0 15px;
+        }
+        .source-links p {
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        .source-links a {
+            display: inline-block;
+            background: white;
+            padding: 6px 16px;
+            margin: 6px 8px 6px 0;
+            border-radius: 40px;
+            text-decoration: none;
+            color: var(--primary);
+            font-size: 0.85rem;
+            border: 1px solid #cbd5e1;
+            transition: 0.2s;
+        }
+        .source-links a:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        .official-link {
+            background: #e0f2fe;
+            padding: 18px;
+            border-radius: 20px;
+            margin: 25px 0 15px;
+            text-align: center;
+        }
+        .official-link a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+        }
+        .section-footer {
+            margin-top: 35px;
+            border-top: 2px dashed #b9d9f0;
+            padding-top: 20px;
+            font-size: 0.85rem;
+            color: #4b5563;
+        }
+        .map-nav-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-right: 12px;
+            margin-bottom: 12px;
+            transition: 0.2s;
+        }
+        .map-nav-btn:hover {
+            background: #0284c7;
+            transform: scale(1.02);
+        }
+        .badge {
+            background: var(--success);
+            color: white;
+            border-radius: 30px;
+            padding: 4px 14px;
+            font-size: 0.75rem;
+            display: inline-block;
+            margin-right: 8px;
+        }
+        .faq-section {
+            margin-top: 30px;
+        }
+        .faq-question {
+            font-weight: bold;
+            color: var(--primary);
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #5b6e8c;
+        }
+        .gov-links-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .gov-link-item {
+            background: #f0f7ff;
+            border: 1px solid #bdd3e8;
+            border-radius: 30px;
+            padding: 8px 16px;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+        .gov-link-item a {
+            text-decoration: none;
+            color: #0369a1;
+        }
+        .gov-link-item:hover {
+            background: #d9eaff;
+        }
+        @media (max-width: 780px) {
+            main.content { padding: 25px 18px; }
+            .nav-btn { padding: 8px 18px; font-size: 0.85rem; }
+            .section h2 { font-size: 1.6rem; }
+        }
+        @media print {
+            .nav, .time-box, .map-nav-btn, .source-links a, .official-link, .section-footer {
+                display: none;
+            }
+            body { background: white; }
+            .content { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+<div class="time-box" id="realTime">⏰ 加载北海时光...</div>
+<header class="header">
+    <h1>🌊 广西北海 · 全景旅行指南</h1>
+    <p>涠洲岛 | 银滩 | 侨港 | 老街 | 本地人推荐 · 官方实时整合</p>
+</header>
+<nav class="nav">
+    <button class="nav-btn active" data-target="section1">🏝️ 涠洲岛攻略</button>
+    <button class="nav-btn" data-target="section2">🏙️ 市区攻略</button>
+    <button class="nav-btn" data-target="section3">🦞 美食攻略</button>
+    <button class="nav-btn" data-target="section4">🚍 交通攻略</button>
+    <button class="nav-btn" data-target="section5">🏨 住宿攻略</button>
+</nav>
+<main class="content">
+    <!-- ========================= 板块1：涠洲岛攻略（无图） ========================= -->
+    <section class="section active" id="section1">
+        <!-- 图片区域已移除 -->
+        <h2>🏝️ 涠洲岛全攻略｜火山岛浪漫漫游记</h2>
+        <div class="content-text">
+            <p><span class="badge">官方权威</span> 涠洲岛是中国最年轻的火山岛，面积24.74km²，鳄鱼山、滴水丹屏、石螺口、天主教堂、五彩滩等必打卡。</p>
+            <h3>🎫 上岛贴士（最新）</h3>
+            <ul>
+                <li><strong>船票+门票</strong>：“来游吧”公众号/官网预订，普通舱150元/人，商务舱240元，门票98元/人。</li>
+                <li><strong>航班时刻</strong>：北海国际客运港↔西角码头，航程65分钟，旺季提前5-7天购票。</li>
+                <li><strong>每日限流</strong>：1.5万人，无预约无法登岛，带好身份证。</li>
+            </ul>
+            <h3>🗺️ 经典路线推荐</h3>
+            <ul>
+                <li><strong>一日精华</strong>：鳄鱼山火山公园 → 滴水丹屏 → 石螺口海滩 → 南湾街日落。</li>
+                <li><strong>两日深度</strong>：Day1 天主教堂+贝壳沙滩；Day2 五彩滩日出+南湾海鲜市场+暮崖观景台。</li>
+                <li><strong>岛上交通</strong>：电动车50-60元/天，环岛轻松；也可包三轮摩托约200元/天。</li>
+            </ul>
+            <div class="highlight-box">
+                💡 游玩心得：五彩滩退潮时海蚀平台绚烂如画，赶海建议带小桶；石螺口可游泳但注意安全线；南湾街沿海公路拍照绝美，傍晚气氛极佳。
+            </div>
+            <h3>⚠️ 避坑·安全提醒</h3>
+            <ul>
+                <li>海鲜现买现加工，提前问清加工费（15-30元/斤），推荐去南湾海鲜市场自购。</li>
+                <li>拒绝码头拉客“低价一日游”，多为购物团；租电动车检查刹车，佩戴头盔。</li>
+                <li>鳄鱼山需徒步上下山，穿舒适运动鞋，做好防晒补水。</li>
+            </ul>
+        </div>
+        <div class="source-links">
+            <p>📚 涠洲岛详细攻略来源（点击跳转）</p>
+            <a href="https://itf.mafengwo.cn/client/note.php/info/?id=1360196" target="_blank" rel="noopener">马蜂窝·涠洲之缘5日游</a>
+            <a href="https://itf.mafengwo.cn/client/note.php/info/?id=5336811" target="_blank" rel="noopener">马蜂窝·中国最美小岛</a>
+            <a href="https://www.weizhoudao.gov.cn/" target="_blank" rel="noopener">涠洲岛管委会官网</a>
+            <a href="https://www.citsguilin.com/article/gonglue/beihai-summer-5.htm" target="_blank" rel="noopener">桂林国旅·5日深度游</a>
+        </div>
+        <div class="section-footer">
+            <a class="map-nav-btn" href="https://ditu.amap.com/search?query=涠洲岛西角码头" target="_blank" rel="noopener">🗺️ 导航至涠洲岛码头</a>
+            <span style="margin-left: 15px;">⏱️ 信息更新：2026年4月 / 整合自官方及旅游平台</span>
+        </div>
+    </section>
+    <!-- ========================= 板块2：市区攻略（无图） ========================= -->
+    <section class="section" id="section2">
+        <!-- 图片区域已移除 -->
+        <h2>🏙️ 北海市区深度游｜银滩·老街·网红村落</h2>
+        <div class="content-text">
+            <h3>✨ 核心必去景点</h3>
+            <ul>
+                <li><strong>银滩</strong>：免费开放（6:00-22:30），沙质细腻，音乐喷泉秀夜晚上演，避开正门人潮往两侧沙滩更惬意。</li>
+                <li><strong>百年老街（珠海路）</strong>：约200年历史骑楼建筑群，最佳机位珠海中路，夜晚灯光复古，特色小吃多。</li>
+                <li><strong>侨港风情街</strong>：越式风情+美食宇宙，糖水、卷粉、炒冰、海鲜烧烤，人均30元吃到撑。</li>
+                <li><strong>金海湾红树林</strong>：2000多亩“海上森林”，可挖沙虫、蛏子，百种鸟类栖息，门票45元。</li>
+                <li><strong>冠头岭+流下村</strong>：流下村是王一博同款打卡白色小屋；冠头岭有“海枯石烂”礁石和紫霞湾灯塔日落。</li>
+            </ul>
+            <h3>🗓️ 路线建议</h3>
+            <ul>
+                <li><strong>2天1夜周末游</strong>：Day1 金海湾红树林→银滩→侨港风情街；Day2 流下村→冠头岭→北海老街。</li>
+                <li><strong>3天2晚悠闲</strong>：D1银滩漫步+侨港夜市；D2老街+流下村+冠头岭日落；D3红树林赶海返程。</li>
+            </ul>
+            <div class="highlight-box">
+                📸 拍照机位：紫霞湾日落（人少贝壳多）、老街沙脊街交汇处、流下村白色咖啡馆外墙。
+            </div>
+        </div>
+        <div class="source-links">
+            <p>🔗 市区游玩超详攻略</p>
+            <a href="https://hk.trip.com/moments/detail/beihai-140-144546788/" target="_blank" rel="noopener">Trip.com·2天1夜周末度假</a>
+            <a href="https://m.cncn.com/lxs/88861/n1257020" target="_blank" rel="noopener">欣欣旅游·超全北海攻略</a>
+            <a href="https://tw.trip.com/moments/detail/beihai-140-144187156/" target="_blank" rel="noopener">Trip.com·椰林海风度假指南</a>
+        </div>
+        <div class="section-footer">
+            <button class="map-nav-btn" onclick="window.open('https://ditu.amap.com/search?query=北海银滩','_blank')">🏖️ 银滩导航</button>
+            <button class="map-nav-btn" onclick="window.open('https://ditu.amap.com/search?query=北海老街','_blank')">🏛️ 老街导航</button>
+        </div>
+    </section>
+    <!-- ========================= 板块3：美食攻略（无图） ========================= -->
+    <section class="section" id="section3">
+        <!-- 图片区域已移除 -->
+        <h2>🦀 北海美食图鉴｜侨港·老街·海鲜自由</h2>
+        <div class="content-text">
+            <h3>🍜 侨港风情街·必吃清单</h3>
+            <ul>
+                <li><strong>蟹仔粉</strong>：鲜蟹熬汤，配料虾丸、火腿，鲜掉眉毛。</li>
+                <li><strong>越南卷粉</strong>：侨越世家4元/条，木耳肉馅蘸鱼露。</li>
+                <li><strong>虾仔饼/春卷</strong>：李姨虾饼5元/个，现炸酥脆；越南春卷包裹大虾香茅。</li>
+                <li><strong>炒冰+糖水</strong>：有间炒冰（菠萝蜜炒冰）、24栋糖水（元肉蛋白果）。</li>
+            </ul>
+            <h3>🦪 海鲜攻略 & 避坑</h3>
+            <p>推荐市场：南澫海鲜市场、侨港海鲜市场、外沙岛。皮皮虾、花蟹、石斑鱼、沙虫最受欢迎。加工费统一定价15-30元/斤，认准明码标价，先买海鲜再找店加工。拒绝路边拉客大排档，保留小票和支付凭证。</p>
+            <h3>🎁 伴手礼·干货</h3>
+            <p>鱿鱼干、虾米、瑶柱、海鸭蛋、蛋黄酥、贝雕工艺品。购买地点：老街正规店铺、侨港干货市场。避坑低价“名贵海参”劣质品。</p>
+            <div class="highlight-box">
+                💎 本地人私藏：侨港籺仔街的槐花粉、炒水籺；老街附近还有阿婆的酸嘢。
+            </div>
+        </div>
+        <div class="source-links">
+            <p>🍽️ 美食信息来源</p>
+            <a href="https://itf.mafengwo.cn/client/note.php/info/?id=3335760" target="_blank" rel="noopener">马蜂窝·侨港美食合集</a>
+            <a href="https://tw.trip.com/moments/detail/beihai-140-144546788/" target="_blank" rel="noopener">Trip.com·美食打卡地</a>
+            <a href="https://www.jianshu.com/p/217cfdb33212" target="_blank" rel="noopener">简书·2026必吃美食榜</a>
+            <a href="https://www.coatingol.com/beihai-seafood-guide.html" target="_blank" rel="noopener">coatingol·海鲜排档实测</a>
+        </div>
+        <div class="section-footer">
+            <p>📌 市场监管投诉：12315 | 海鲜价格公示可查北海市场监管局官网</p>
+        </div>
+    </section>
+    <!-- ========================= 板块4：交通攻略（无图） ========================= -->
+    <section class="section" id="section4">
+        <!-- 图片区域已移除 -->
+        <h2>🚍 交通全攻略｜公交·租车·网约车·上岛</h2>
+        <div class="content-text">
+            <h3>✈️ 抵达北海</h3>
+            <ul><li><strong>飞机</strong>：福成机场→市区 机场大巴20元/人，打车80-100元。</li><li><strong>高铁</strong>：北海站位于市中心，出站打车到银滩约15元，广州南→北海约5.5h。</li></ul>
+            <h3>🚌 市区公交 & 旅游专线</h3>
+            <ul><li><strong>铛铛景区专线</strong>：18元/人，三天内不限次乘坐，覆盖冠头岭、老街、侨港、银滩、红树林等14个景点。</li>
+            <li><strong>常规公交</strong>：101路（火车站→冠头岭）、21路（银滩→南珠汽车站），票价1-2元。</li>
+            <li><strong>网约公交</strong>：部分区域可尝试滴滴公交/动态巴士，需小程序查询。</li></ul>
+            <h3>🛵 电动车租赁（最推荐）</h3>
+            <p>市区租车30-40元/天，旺季50-60元。景点集中，骑行穿梭银滩、侨港、老街约10-20分钟。注意：部分景区需在外围还车后步行进入，务必佩戴安全头盔。</p>
+            <h3>🚕 网约车/出租车</h3>
+            <p>起步价约7-8元，银滩→侨港约12元，火车站→老街约10元。拒乘黑车，线上平台叫车有保障。</p>
+            <h3>⛴️ 上岛交通（涠洲岛）</h3>
+            <p>北海国际客运港乘船，“北游25/26”大型客轮更稳，船票提前线上预订。岛上租电瓶车60元/天，建议提前联系民宿老板码头接送。</p>
+            <div class="highlight-box">
+                🚦 温馨提示：旺季自驾不建议开车去侨港、冠头岭，道路狭窄停车难。共享电动车覆盖市区，但头盔有限。
+            </div>
+        </div>
+        <div class="source-links">
+            <p>🚎 交通实时查询 & 攻略</p>
+            <a href="https://m.cncn.com/lxs/88861/n1257020" target="_blank" rel="noopener">欣欣旅游·交通详解</a>
+            <a href="https://itf.mafengwo.cn/client/note.php/info/?id=3477660" target="_blank" rel="noopener">马蜂窝·涠洲岛实用攻略</a>
+            <a href="https://tw.trip.com/moments/theme/poi-beihai-railway-station-15139035-guides-993135/" target="_blank" rel="noopener">Trip.com·北海站指南</a>
+        </div>
+        <div class="section-footer">
+            <button class="map-nav-btn" onclick="window.open('https://ditu.amap.com/search?query=北海国际客运港','_blank')">⛴️ 客运港导航</button>
+            <button class="map-nav-btn" onclick="window.open('https://ditu.amap.com/search?query=北海福成机场','_blank')">✈️ 机场导航</button>
+        </div>
+    </section>
+    <!-- ========================= 板块5：住宿攻略（无图） ========================= -->
+    <section class="section" id="section5">
+        <!-- 图片区域已移除 -->
+        <h2>🏡 住宿攻略｜性价比·亲子·轻奢全览</h2>
+        <div class="content-text">
+            <h3>💰 各片区定位 & 价格参考</h3>
+            <ul>
+                <li><strong>银滩片区</strong>：海景民宿190-460元/晚，近沙滩，亲子首选。</li>
+                <li><strong>侨港片区</strong>：160-330元/晚，美食环绕，夜生活丰富，性价比之王。</li>
+                <li><strong>市区（北部湾广场/老街）</strong>：110-210元/晚，交通便利，经济实惠。</li>
+                <li><strong>涠洲岛</strong>：200-800元/晚，深度体验火山岛风情。</li>
+            </ul>
+            <h3>🏆 性价比之选（真实好评）</h3>
+            <ul>
+                <li>北海拾壹民宿（银滩国际客运港店）——近海边，房东附赠美食清单。</li>
+                <li>花漾民宿（北海银滩店）——评分9.6/10，价格亲民。</li>
+                <li>涠洲岛·铭居客栈（贝壳沙滩店）——房东热心规划路线，位置便利。</li>
+            </ul>
+            <h3>✨ 极致享受推荐</h3>
+            <ul>
+                <li>北海万豪度假酒店：豪华配套，一线海景。</li>
+                <li>橘颂海景民宿（银滩国际客运码头店）：步行2分钟到银滩，橘子海日落。</li>
+                <li>涠洲岛礁石民宿：火山岩风格，推窗见海，极致野奢体验。</li>
+            </ul>
+            <div class="highlight-box">
+                📅 预订贴士：五一/国庆房价上涨2-3倍，提前15天预订并选择“免费取消”房型，拒绝私下转账，走正规平台。
+            </div>
+        </div>
+        <div class="source-links">
+            <p>🏨 住宿推荐原文 & 预订平台</p>
+            <a href="https://tw.trip.com/moments/detail/beihai-140-144331006/" target="_blank" rel="noopener">Trip.com·亲子躺平美宿</a>
+            <a href="https://www.wingontravel.com/hotel/detail-beihai-101028364/beihai-silver-beach-pickup-homestay" target="_blank" rel="noopener">永安·拾壹民宿</a>
+            <a href="https://hk.trip.com/moments/detail/beihai-140-144473022/" target="_blank" rel="noopener">Trip.com·涠洲岛礁石民宿</a>
+        </div>
+        <div class="section-footer">
+            <p>🏅 官方认证诚信民宿名单可查阅北海市文旅局公众号 | 价格监管热线12358</p>
+        </div>
+    </section>
+    <!-- 常见问题板块 -->
+    <div class="faq-section">
+        <h2>❓ 常见问题 (FAQ)</h2>
+        <div class="content-text">
+            <p class="faq-question">Q: 去涠洲岛需要提前订票吗？</p>
+            <p>A: 是的，建议提前3-7天在“来游吧”官网或小程序预订船票，旺季更需提前。</p>
+            <p class="faq-question">Q: 北海海鲜贵不贵？</p>
+            <p>A: 海鲜价格因季节和种类而异，建议去本地市场购买，然后找店加工，加工费明码标价。</p>
+            <p class="faq-question">Q: 北海适合亲子游吗？</p>
+            <p>A: 非常适合，银滩沙质细腻，涠洲岛可赶海，还有多个亲子民宿。</p>
+            <p class="faq-question">Q: 北海最佳旅游季节是什么时候？</p>
+            <p>A: 4-11月最佳，天气温暖，适合海滨活动。避开法定节假日体验更佳。</p>
+        </div>
+    </div>
+</main>
+<footer>
+    <!-- 政府部门官网链接 -->
+    <div class="gov-links-container">
+        <span class="gov-link-item"><a href="https://www.beihai.gov.cn/" target="_blank" rel="noopener">北海市人民政府</a></span>
+        <span class="gov-link-item"><a href="https://wlt.gxzf.gov.cn/" target="_blank" rel="noopener">广西文旅厅</a></span>
+        <span class="gov-link-item"><a href="https://www.weizhoudao.gov.cn/" target="_blank" rel="noopener">涠洲岛管委会</a></span>
+        <span class="gov-link-item"><a href="https://www.12315.cn/" target="_blank" rel="noopener">12315投诉平台</a></span>
+    </div>
+    <p>© 广西北海旅游攻略 | 数据综合自北海市文旅局、涠洲岛管委会、马蜂窝、携程、Trip.com等公开渠道 | 仅作信息展示</p>
+    <p style="margin-top: 8px;">✨ 静态公益网站 · 所有链接均指向原始来源 · 信息更新至2026年4月 ✨</p>
+</footer>
+<script>
+    (function() {
+        // 实时北京时间
+        function updateTime() {
+            const now = new Date();
+            const opts = { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false, timeZone: 'Asia/Shanghai' };
+            document.getElementById('realTime').innerHTML = `⏰ 北海时间：${now.toLocaleString('zh-CN', opts)}`;
+        }
+        updateTime();
+        setInterval(updateTime, 1000);
+        // 导航切换（五个板块）
+        const btns = document.querySelectorAll('.nav-btn');
+        const sections = document.querySelectorAll('.section');
+        function switchSection(targetId) {
+            sections.forEach(sec => sec.classList.remove('active'));
+            const targetSec = document.getElementById(targetId);
+            if (targetSec) targetSec.classList.add('active');
+            btns.forEach(btn => btn.classList.remove('active'));
+            const activeBtn = Array.from(btns).find(btn => btn.dataset.target === targetId);
+            if (activeBtn) activeBtn.classList.add('active');
+        }
+        btns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const id = btn.dataset.target;
+                if (id) switchSection(id);
+            });
+        });
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    })();
+</script>
+</body>
+</html>
